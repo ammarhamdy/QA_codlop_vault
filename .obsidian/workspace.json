@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "de1a4ffb6cc252e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "a16e7386babd0bbe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e32a5d7013c11c1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/02 - Matching and No Offers/TC-SR-034-Edit-after-offers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TC-SR-034-Edit-after-offers"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "653793c3b4a61ce0",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5f02f29ef51d591",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c63e64d536a935a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8f68ed4a23f7e2f0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "682eaff395fc097e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 658.1508560180664
+  },
+  "right": {
+    "id": "7522f7be7c095378",
+    "type": "split",
+    "children": [
+      {
+        "id": "f9700fa008b1c43f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17715fd960a43dff",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Projects/Project-Azer/Test-Cases/Partnership request/TC-001-Successful-Partnership-Request-Submission.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TC-001-Successful-Partnership-Request-Submission"
+            }
+          },
+          {
+            "id": "2e2a60e894ae516f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Projects/Project-Azer/Test-Cases/Partnership request/TC-001-Successful-Partnership-Request-Submission.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TC-001-Successful-Partnership-Request-Submission"
+            }
+          },
+          {
+            "id": "6d7d6621ba299ff4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "937ce7d514809992",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "849e886a970ec3d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Projects/Project-Azer/Test-Cases/Partnership request/TC-001-Successful-Partnership-Request-Submission.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TC-001-Successful-Partnership-Request-Submission"
+            }
+          },
+          {
+            "id": "3cc0b79189e80aa2",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "0c63e64d536a935a",
+  "lastOpenFiles": [
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-23-Submit-Warranty-Claim.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-24-Reschedule-Service-Appointment.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-22-View-Request-History.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-21-Rate-Provider-and-Platform.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-20-View-Invoice.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-19-Refund-Processing.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-18-Cancel-Service-Request.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-17-Report-a-Problem-and-Open-Dispute.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-16-Automatic-Service-Completion.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-15-Confirm-Service-Completion.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-14-Reject-Additional-Cost.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-13-Approve-Additional-Cost.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-12-Track-Provider-and-Service-Execution.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-09-Pay-for-Service.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-11-Confirm-Service-Appointment.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-10-Handle-Payment-Failure.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-08-Accept-Offer.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-07-Chat-and-Negotiate.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-06-Receive-and-Compare-Offers.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-05-Handle-No-Offers-Received.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-04-Publish-Request-and-Match-Providers.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-03-Create-Scheduled-Service-Request.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-02-Create-Instant-Service-Request.md",
+    "Projects/Project-Fixly/Requirements/User-Flows/UF-01-Browse-and-Select-Service.md",
+    "Projects/Project-Fixly/Requirements/User-Flows",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/02 - Matching and No Offers/TC-SR-033-All-offers-expire.md",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/02 - Matching and No Offers/TC-SR-034-Edit-after-offers.md",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/11 - Basic and Golden Warranty",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/10 - Invoice Rating and History",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/09 - Cancellation and Refund",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/08 - Completion and Disputes",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/07 - Additional Cost",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/06 - Assignment and Execution",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/05 - Checkout and Payment",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/04 - Offers and Chat",
+    "Projects/Project-Fixly/Test-Cases/Customer-Service-Request/03 - Scheduled Requests",
+    "Projects/Project-Chalets/Attachments/Pasted image 20261101133642.png",
+    "Projects/Project-Chalets/Attachments/Pasted image 20261101134007.png",
+    "Archive/Projects/Project-Azer/Scripts/bash/main_image.png",
+    "Archive/Projects/Project-Azer/Scripts/bash/image.png",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Pasted image 20260909172759.png"
+  ]
+}
