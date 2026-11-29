@@ -191,22 +191,22 @@ Launch / Bootstrap
 
 # 3. الأدوار
 
-\| Role ID | الدور | الوصف |
-|---|---|---|
-| ROLE-01 | Guest | مستخدم قبل الدخول |
-| ROLE-02 | Customer | عميل مسجل |
-| ROLE-03 | Provider Applicant | مقدم طلب انضمام كمزود |
-| ROLE-04 | Individual Provider | مزود فرد معتمد |
-| ROLE-05 | Company Provider | شركة/مؤسسة مزودة للخدمة |
-| ROLE-06 | Support Agent | دعم العملاء |
-| ROLE-07 | Provider Reviewer | مراجعة واعتماد المزودين |
-| ROLE-08 | Operations | متابعة الطلبات والنزاعات |
-| ROLE-09 | Finance | المدفوعات والسحب والتسويات |
-| ROLE-10 | Admin | إدارة تشغيلية |
-| ROLE-11 | Super Admin | كامل الصلاحيات والإعدادات الحساسة |
-| ROLE-12 | Company Dispatcher | منسّق منشأة: يقدّم العروض ويسند المهام، بدون محفظة (CR-003) |
-| ROLE-13 | Company Technician | فني تابع لمنشأة: ينفذ المهام المسندة له فقط (CR-003) |
-| SYSTEM | System | المهام المجدولة والتوزيع والإشعارات |
+| Role ID | الدور               | الوصف                                                       |
+| ------- | ------------------- | ----------------------------------------------------------- |
+| ROLE-01 | Guest               | مستخدم قبل الدخول                                           |
+| ROLE-02 | Customer            | عميل مسجل                                                   |
+| ROLE-03 | Provider Applicant  | مقدم طلب انضمام كمزود                                       |
+| ROLE-04 | Individual Provider | مزود فرد معتمد                                              |
+| ROLE-05 | Company Provider    | شركة/مؤسسة مزودة للخدمة                                     |
+| ROLE-06 | Support Agent       | دعم العملاء                                                 |
+| ROLE-07 | Provider Reviewer   | مراجعة واعتماد المزودين                                     |
+| ROLE-08 | Operations          | متابعة الطلبات والنزاعات                                    |
+| ROLE-09 | Finance             | المدفوعات والسحب والتسويات                                  |
+| ROLE-10 | Admin               | إدارة تشغيلية                                               |
+| ROLE-11 | Super Admin         | كامل الصلاحيات والإعدادات الحساسة                           |
+| ROLE-12 | Company Dispatcher  | منسّق منشأة: يقدّم العروض ويسند المهام، بدون محفظة (CR-003) |
+| ROLE-13 | Company Technician  | فني تابع لمنشأة: ينفذ المهام المسندة له فقط (CR-003)        |
+| SYSTEM  | System              | المهام المجدولة والتوزيع والإشعارات                         |
 
 ------------------------------------------------------------------------
 
