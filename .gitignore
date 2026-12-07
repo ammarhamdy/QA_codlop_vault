@@ -1,23 +1,27 @@
-# ==========================================
-# 1. Ignore Local Workspace & OS Garbage
-# ==========================================
+# ============================================================================
+# 1. Operating System & Temporary Files
+# ============================================================================
 .DS_Store
 Thumbs.db
 *.log
 *.tmp
 
-
-# ====================================================================
-# 2. EDITOR JUNK (IDE specific configs)
-# ====================================================================
+# ============================================================================
+# 2. Editor & AI Assistant Configurations
+# ============================================================================
 .vscode/
 .idea/
-.gemini
+.gemini/
 
-
-# ====================================================================
-# 3. TOTAL OBSIDIAN CONFIGURATION ISOLATION
-# ====================================================================
-# This ignores your themes, plugins, dropdown properties, and layouts.
-# You and your colleague can now have completely different setups.
+# ============================================================================
+# 3. Obsidian Vault Configuration
+# ============================================================================
+# Ignores local themes, plugins, properties, and workspace layouts so each
+# collaborator can maintain an independent setup.
 .obsidian/
+
+# ============================================================================
+# 4. Environment Files
+# ============================================================================
+# Ignores any file or directory named "env" at any depth in the repository.
+env
